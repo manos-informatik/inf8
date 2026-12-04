@@ -1,0 +1,77 @@
+digraph LZ8 {
+  graph [rankdir=TB, fontname="Noto Sans", nodesep=0.35, ranksep=0.75, splines=true, pad=0.3,
+         label="Legende:  ——  notwendig      - - -  empfohlen      ═══ (blau)  schaltet erst eine höhere Stufe des Ziels frei\nKantenbeschriftung:  [Rang in der Ausgangsstation]  benötigte Kenntnisse", labelloc=b, fontsize=11];
+  node  [shape=box, style="rounded,filled", fontname="Noto Sans", fontsize=11, penwidth=0.8, color="#555555", margin="0.12,0.06"];
+  edge  [fontname="Noto Sans", fontsize=8.5, color="#444444", fontcolor="#333333", arrowsize=0.7];
+
+  G     [label=<<b>Grundlagen</b><br/><font point-size="9">Regelunterricht: Variablen, if,<br/>for/while, Funktionen mit Parametern</font>>, fillcolor="#eeeeee"];
+
+  VC    [label=<<b>Zustand &amp; Eingabe</b><br/><font point-size="9">Volume Controller · LZ 1–2</font>>, fillcolor="#fde9c9"];
+  MOD   [label=<<b>Problemmodellierung</b><br/><font point-size="9">BWINF-Werkstatt · LZ 2–4<br/>zeitgebunden bis 17.11.</font>>, fillcolor="#fde9c9"];
+  ZUF   [label=<<b>Zufall &amp; Simulation</b><br/><font point-size="9">random(), Random Walk · LZ 5</font>>, fillcolor="#fde9c9"];
+  A1    [label=<<b>1D-Felder</b><br/><font point-size="9">Array, Durchlauf, Index · (LZ 5)</font>>, fillcolor="#d6e6f7"];
+  REK   [label=<<b>Rekursion (visuell)</b><br/><font point-size="9">Baum, Sierpinski · ⊕ LZ 7</font>>, fillcolor="#e6dcf2"];
+
+  SIEB  [label=<<b>Sieb des Eratosthenes</b><br/><font point-size="9">Markierliste · LZ 10</font>>, fillcolor="#d6e6f7"];
+  SUCH  [label=<<b>Suchen</b><br/><font point-size="9">linear / binär · LZ 11</font>>, fillcolor="#fbd9c3"];
+  CA1   [label=<<b>1D-Automaten</b><br/><font point-size="9">Regel 30/31, Regelraum · LZ 6–7</font>>, fillcolor="#cfeee6"];
+  OOP   [label=<<b>Objekte &amp; ArrayList</b><br/><font point-size="9">Klasse, dynamische Liste · ⊕ LZ 5</font>>, fillcolor="#d6e6f7"];
+  A2    [label=<<b>2D-Felder</b><br/><font point-size="9">int[][], geschachtelte Schleifen</font>>, fillcolor="#d6e6f7"];
+
+  CODE  [label=<<b>Codierung</b><br/><font point-size="9">Bitmuster, Lauflänge · ⊕ LZ 7/10</font>>, fillcolor="#cfeee6"];
+  SORT  [label=<<b>Sortieren</b><br/><font point-size="9">Selection/Bubble Sort · LZ 12</font>>, fillcolor="#fbd9c3"];
+  GOL   [label=<<b>Game of Life</b><br/><font point-size="9">Nachbarzählung, Doppelpuffer · LZ 8</font>>, fillcolor="#cfeee6"];
+
+  VIS   [label=<<b>Algorithmen animieren</b><br/><font point-size="9">Schritt pro Frame · LZ 13</font>>, fillcolor="#fbd9c3"];
+  MODL  [label=<<b>Simulationsmodelle</b><br/><font point-size="9">Waldbrand, Epidemie · LZ 9</font>>, fillcolor="#cfeee6"];
+  WEG   [label=<<b>Wegsuche</b><br/><font point-size="9">Wellenausbreitung · LZ 15</font>>, fillcolor="#e6dcf2"];
+
+  EFF   [label=<<b>Effizienz messen</b><br/><font point-size="9">Zählen, Messreihen · LZ 14</font>>, fillcolor="#fbd9c3"];
+  BACK  [label=<<b>Backtracking</b><br/><font point-size="9">nur Projektoption · LZ 16</font>>, fillcolor="#e6dcf2"];
+
+  CT    [label=<<b>Castle Turing</b><br/><font point-size="9">Abschlussprojekt · LZ 16–17<br/>Zugang: Rang II in drei beliebigen Stationen</font>>, fillcolor="#f5f0c8", penwidth=1.4];
+
+  {rank=same; VC; MOD; ZUF; A1; REK;}
+  {rank=same; SIEB; SUCH; CA1; OOP; A2;}
+  {rank=same; CODE; SORT; GOL;}
+  {rank=same; VIS; MODL; WEG;}
+  {rank=same; EFF; BACK;}
+
+  G -> VC   [label="Variablen, if/else,\nkeyPressed()"];
+  G -> MOD  [label="Grundstrukturen\nfür Pseudocode"];
+  G -> ZUF  [label="Zählschleife,\nRückgabewerte"];
+  G -> A1   [label="Zählschleife"];
+  G -> REK  [label="Funktionen mit\nParametern"];
+
+  A1 -> ZUF  [xlabel="\n\n\n[I] Zählen in einem\nArray → ab Stufe II", color="#1f5fa8", fontcolor="#1f5fa8", penwidth=1.8];
+  A1 -> SIEB [label="[I] boolean-Array,\nIndex trägt Bedeutung"];
+  A1 -> SUCH [label="[I] Durchlauf mit\nAbbruch"];
+  A1 -> CA1  [label="[II] Nachbarzugriff i±1,\nRandbehandlung, Kopieren"];
+  A1 -> OOP  [label="[II] feste Länge\nals Grenze erlebt"];
+  A1 -> A2   [label="[II] Indexarithmetik"];
+  A1 -> SORT [label="[II] Tauschen über\nHilfsvariable, i+1-Grenzen"];
+  A1 -> CODE [label="[II] Array ↔ String,\ncharAt()"];
+
+  OOP -> ZUF [label="[I] ArrayList von Objekten\n→ ab Stufe III", color="#1f5fa8", fontcolor="#1f5fa8", penwidth=1.8];
+  CA1 -> CODE [label="[II] Regelnummer\nals Bitmuster", style=dashed];
+  CA1 -> GOL  [label="[II] synchrone Regel-\nanwendung, Doppelpuffer"];
+  A2  -> GOL  [label="[I] int[][] lesen\nund schreiben"];
+  SUCH -> SORT [label="[II] binäre Suche\nbraucht Sortierung", style=dashed];
+
+  SORT -> VIS [label="[I] Verfahren und\nInvariante verstanden"];
+  VC   -> VIS [label="[II] Zustand in globalen\nVariablen über Frames"];
+  GOL  -> MODL [label="[II] Übergangsregel\nselbst verändern"];
+  ZUF  -> MODL [label="[I] Wahrscheinlichkeit\nin einer Regel"];
+  A2   -> WEG  [label="[II] Nachbarn mit Rand-\nprüfung, parallele Felder"];
+  GOL  -> WEG  [label="[I] Ausbreitung\nin Generationen", style=dashed];
+  VC   -> WEG  [label="[II] Zustandsraum,\nErreichbarkeit", style=dashed];
+
+  SORT -> EFF [label="[I] zwei lauffähige\nVerfahren"];
+  SUCH -> EFF [label="[II] Schritte zählen,\nAufwand vergleichen"];
+  ZUF  -> EFF [label="[II] Zufallsdaten,\nMittelwert, Diagramm", style=dashed];
+  REK  -> BACK [label="[II] Abbruchbedingung,\nAufrufstapel"];
+  WEG  -> BACK [label="[I] Labyrinth als Feld,\nbesucht markieren"];
+
+  EFF -> CT  [style=invis];
+  BACK -> CT [style=invis];
+}

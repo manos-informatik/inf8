@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" height="792pt" viewBox="0.00 0.00 1662.00 792.00" width="1662pt">
+<g class="graph" id="graph0" transform="scale(1 1) rotate(0) translate(21.6 770.52)">
+<title>LZ8</title>
+<polygon fill="white" points="-21.6,21.6 -21.6,-770.52 1639.99,-770.52 1639.99,21.6 -21.6,21.6" stroke="none"/>
+<text font-family="Noto Sans" font-size="11.00" text-anchor="middle" x="809.2" y="-25.05">Legende:  ——  notwendig      - - -  empfohlen      ═══ (blau)  schaltet erst eine höhere Stufe des Ziels frei</text>
+<text font-family="Noto Sans" font-size="11.00" text-anchor="middle" x="809.2" y="-9.3">Kantenbeschriftung:  [Rang in der Ausgangsstation]  benötigte Kenntnisse</text>
+
+<g class="node" id="node1">
+<title>G</title>
+<path d="M443.65,-748.92C443.65,-748.92 295.12,-748.92 295.12,-748.92 289.12,-748.92 283.12,-742.92 283.12,-736.92 283.12,-736.92 283.12,-723.28 283.12,-723.28 283.12,-717.28 289.12,-711.28 295.12,-711.28 295.12,-711.28 443.65,-711.28 443.65,-711.28 449.65,-711.28 455.65,-717.28 455.65,-723.28 455.65,-723.28 455.65,-736.92 455.65,-736.92 455.65,-742.92 449.65,-748.92 443.65,-748.92" fill="#eeeeee" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="336.39" y="-735.15">Grundlagen</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="309.01" y="-726.05">Regelunterricht: Variablen, if,</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="291.76" y="-717.05">for/while, Funktionen mit Parametern</text>
+</g>
+
+<g class="node" id="node2">
+<title>VC</title>
+<path d="M420.78,-630.96C420.78,-630.96 318,-630.96 318,-630.96 312,-630.96 306,-624.96 306,-618.96 306,-618.96 306,-606.96 306,-606.96 306,-600.96 312,-594.96 318,-594.96 318,-594.96 420.78,-594.96 420.78,-594.96 426.78,-594.96 432.78,-600.96 432.78,-606.96 432.78,-606.96 432.78,-618.96 432.78,-618.96 432.78,-624.96 426.78,-630.96 420.78,-630.96" fill="#fde9c9" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="318.39" y="-613.51">Zustand &amp; Eingabe</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="314.64" y="-604.41">Volume Controller · LZ 1–2</text>
+</g>
+
+<g class="edge" id="edge1">
+<title>G-&gt;VC</title>
+<path d="M369.39,-711.11C369.39,-691.88 369.39,-661.22 369.39,-639.49" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="371.84,-639.59 369.39,-632.59 366.94,-639.59 371.84,-639.59" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="403.14" y="-676.21">Variablen, if/else,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="403.14" y="-663.46">keyPressed()</text>
+</g>
+
+<g class="node" id="node3">
+<title>MOD</title>
+<path d="M269.28,-631.78C269.28,-631.78 157.5,-631.78 157.5,-631.78 151.5,-631.78 145.5,-625.78 145.5,-619.78 145.5,-619.78 145.5,-606.14 145.5,-606.14 145.5,-600.14 151.5,-594.14 157.5,-594.14 157.5,-594.14 269.28,-594.14 269.28,-594.14 275.28,-594.14 281.28,-600.14 281.28,-606.14 281.28,-606.14 281.28,-619.78 281.28,-619.78 281.28,-625.78 275.28,-631.78 269.28,-631.78" fill="#fde9c9" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="154.14" y="-618.01">Problemmodellierung</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="160.51" y="-608.91">BWINF-Werkstatt · LZ 2–4</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="163.89" y="-599.91">zeitgebunden bis 17.11.</text>
+</g>
+
+<g class="edge" id="edge2">
+<title>G-&gt;MOD</title>
+<path d="M337.57,-710.9C324.59,-703.12 309.62,-693.68 296.64,-684.28 276.62,-669.78 255.35,-651.76 239.32,-637.6" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="241.22,-636.01 234.36,-633.18 237.96,-639.67 241.22,-636.01" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="330.01" y="-676.21">Grundstrukturen</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="330.01" y="-663.46">für Pseudocode</text>
+</g>
+
+<g class="node" id="node4">
+<title>ZUF</title>
+<path d="M1368.28,-630.96C1368.28,-630.96 1250.5,-630.96 1250.5,-630.96 1244.5,-630.96 1238.5,-624.96 1238.5,-618.96 1238.5,-618.96 1238.5,-606.96 1238.5,-606.96 1238.5,-600.96 1244.5,-594.96 1250.5,-594.96 1250.5,-594.96 1368.28,-594.96 1368.28,-594.96 1374.28,-594.96 1380.28,-600.96 1380.28,-606.96 1380.28,-606.96 1380.28,-618.96 1380.28,-618.96 1380.28,-624.96 1374.28,-630.96 1368.28,-630.96" fill="#fde9c9" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="1257.64" y="-613.51">Zufall &amp; Simulation</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="1247.14" y="-604.41">random(), Random Walk · LZ 5</text>
+</g>
+
+<g class="edge" id="edge3">
+<title>G-&gt;ZUF</title>
+<path d="M455.72,-718.53C636.91,-696.33 1054.53,-645.18 1229.74,-623.72" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="1230,-626.15 1236.65,-622.87 1229.4,-621.29 1230,-626.15" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="953.96" y="-676.21">Zählschleife,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="953.96" y="-663.46">Rückgabewerte</text>
+</g>
+
+<g class="node" id="node5">
+<title>A1</title>
+<path d="M928.4,-630.96C928.4,-630.96 808.38,-630.96 808.38,-630.96 802.38,-630.96 796.38,-624.96 796.38,-618.96 796.38,-618.96 796.38,-606.96 796.38,-606.96 796.38,-600.96 802.38,-594.96 808.38,-594.96 808.38,-594.96 928.4,-594.96 928.4,-594.96 934.4,-594.96 940.4,-600.96 940.4,-606.96 940.4,-606.96 940.4,-618.96 940.4,-618.96 940.4,-624.96 934.4,-630.96 928.4,-630.96" fill="#d6e6f7" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="842.14" y="-613.51">1D-Felder</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="805.01" y="-604.41">Array, Durchlauf, Index · (LZ 5)</text>
+</g>
+
+<g class="edge" id="edge4">
+<title>G-&gt;A1</title>
+<path d="M448.18,-710.92C541.05,-689.49 694.54,-654.08 788.07,-632.49" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="788.34,-634.94 794.61,-630.98 787.24,-630.17 788.34,-634.94" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="686.46" y="-669.83">Zählschleife</text>
+</g>
+
+<g class="node" id="node6">
+<title>REK</title>
+<path d="M108.78,-630.96C108.78,-630.96 12,-630.96 12,-630.96 6,-630.96 0,-624.96 0,-618.96 0,-618.96 0,-606.96 0,-606.96 0,-600.96 6,-594.96 12,-594.96 12,-594.96 108.78,-594.96 108.78,-594.96 114.78,-594.96 120.78,-600.96 120.78,-606.96 120.78,-606.96 120.78,-618.96 120.78,-618.96 120.78,-624.96 114.78,-630.96 108.78,-630.96" fill="#e6dcf2" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="9.77" y="-613.51">Rekursion (visuell)</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="8.64" y="-604.41">Baum, Sierpinski · ⊕ LZ 7</text>
+</g>
+
+<g class="edge" id="edge5">
+<title>G-&gt;REK</title>
+<path d="M286.7,-710.96C258.67,-703.84 227.42,-694.83 199.64,-684.28 163.73,-670.65 124.87,-650.53 97.35,-635.31" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="98.88,-633.36 91.58,-632.09 96.5,-637.64 98.88,-633.36" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="230.01" y="-676.21">Funktionen mit</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="230.01" y="-663.46">Parametern</text>
+</g>
+
+<g class="node" id="node15">
+<title>VIS</title>
+<path d="M723.15,-283.64C723.15,-283.64 601.62,-283.64 601.62,-283.64 595.62,-283.64 589.62,-277.64 589.62,-271.64 589.62,-271.64 589.62,-259.64 589.62,-259.64 589.62,-253.64 595.62,-247.64 601.62,-247.64 601.62,-247.64 723.15,-247.64 723.15,-247.64 729.15,-247.64 735.15,-253.64 735.15,-259.64 735.15,-259.64 735.15,-271.64 735.15,-271.64 735.15,-277.64 729.15,-283.64 723.15,-283.64" fill="#fbd9c3" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="598.26" y="-266.19">Algorithmen animieren</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="611.39" y="-257.09">Schritt pro Frame · LZ 13</text>
+</g>
+
+<g class="edge" id="edge20">
+<title>VC-&gt;VIS</title>
+<path d="M357.75,-594.6C345.92,-575.82 328.36,-544.55 321.39,-514.64 305.7,-447.34 314.84,-418.36 356.39,-363.14 408.31,-294.13 509.56,-273.31 581.36,-267.63" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="581.21,-270.1 588.01,-267.15 580.85,-265.21 581.21,-270.1" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="365.58" y="-443.56">[II] Zustand in globalen</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="365.58" y="-430.81">Variablen über Frames</text>
+</g>
+
+<g class="node" id="node17">
+<title>WEG</title>
+<path d="M409.03,-283.64C409.03,-283.64 307.75,-283.64 307.75,-283.64 301.75,-283.64 295.75,-277.64 295.75,-271.64 295.75,-271.64 295.75,-259.64 295.75,-259.64 295.75,-253.64 301.75,-247.64 307.75,-247.64 307.75,-247.64 409.03,-247.64 409.03,-247.64 415.03,-247.64 421.03,-253.64 421.03,-259.64 421.03,-259.64 421.03,-271.64 421.03,-271.64 421.03,-277.64 415.03,-283.64 409.03,-283.64" fill="#e6dcf2" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="329.89" y="-266.19">Wegsuche</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="304.39" y="-257.09">Wellenausbreitung · LZ 15</text>
+</g>
+
+<g class="edge" id="edge25">
+<title>VC-&gt;WEG</title>
+<path d="M322.28,-594.65C306.69,-587.57 289.9,-578.37 276.39,-567.14 227.42,-526.44 211.46,-512.15 191.64,-451.64 167.81,-378.89 256.7,-318.28 313.8,-287.81" fill="none" stroke="#444444" stroke-dasharray="5,2"/>
+<polygon fill="#444444" points="314.87,-290.01 319.94,-284.6 312.6,-285.67 314.87,-290.01" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="228.01" y="-443.56">[II] Zustandsraum,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="228.01" y="-430.81">Erreichbarkeit</text>
+</g>
+
+<g class="node" id="node16">
+<title>MODL</title>
+<path d="M931.65,-283.64C931.65,-283.64 825.12,-283.64 825.12,-283.64 819.12,-283.64 813.12,-277.64 813.12,-271.64 813.12,-271.64 813.12,-259.64 813.12,-259.64 813.12,-253.64 819.12,-247.64 825.12,-247.64 825.12,-247.64 931.65,-247.64 931.65,-247.64 937.65,-247.64 943.65,-253.64 943.65,-259.64 943.65,-259.64 943.65,-271.64 943.65,-271.64 943.65,-277.64 937.65,-283.64 931.65,-283.64" fill="#cfeee6" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="824.76" y="-266.19">Simulationsmodelle</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="821.76" y="-257.09">Waldbrand, Epidemie · LZ 9</text>
+</g>
+
+<g class="edge" id="edge22">
+<title>ZUF-&gt;MODL</title>
+<path d="M1378.36,-594.64C1391.42,-588.16 1403.46,-579.29 1411.39,-567.14 1420.9,-552.58 1414.98,-502.09 1403.39,-478.64 1356.34,-383.4 1328.98,-356.98 1233.39,-310.64 1227.11,-307.59 1054.26,-287.09 952.11,-275.18" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="952.41,-272.75 945.18,-274.37 951.84,-277.61 952.41,-272.75" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1431.14" y="-443.56">[I] Wahrscheinlichkeit</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1431.14" y="-430.81">in einer Regel</text>
+</g>
+
+<g class="node" id="node18">
+<title>EFF</title>
+<path d="M1133.91,-168.14C1133.91,-168.14 1028.88,-168.14 1028.88,-168.14 1022.88,-168.14 1016.88,-162.14 1016.88,-156.14 1016.88,-156.14 1016.88,-144.14 1016.88,-144.14 1016.88,-138.14 1022.88,-132.14 1028.88,-132.14 1028.88,-132.14 1133.91,-132.14 1133.91,-132.14 1139.91,-132.14 1145.91,-138.14 1145.91,-144.14 1145.91,-144.14 1145.91,-156.14 1145.91,-156.14 1145.91,-162.14 1139.91,-168.14 1133.91,-168.14" fill="#fbd9c3" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="1036.02" y="-150.69">Effizienz messen</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="1025.52" y="-141.59">Zählen, Messreihen · LZ 14</text>
+</g>
+
+<g class="edge" id="edge28">
+<title>ZUF-&gt;EFF</title>
+<path d="M1380.55,-604.9C1445.48,-594.06 1531.39,-566.68 1531.39,-497.64 1531.39,-497.64 1531.39,-497.64 1531.39,-264.64 1531.39,-187.77 1281.39,-162.44 1154.07,-154.52" fill="none" stroke="#444444" stroke-dasharray="5,2"/>
+<polygon fill="#444444" points="1154.51,-152.09 1147.37,-154.11 1154.21,-156.98 1154.51,-152.09" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1574.89" y="-385.81">[II] Zufallsdaten,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1574.89" y="-373.06">Mittelwert, Diagramm</text>
+</g>
+
+<g class="edge" id="edge6">
+<title>A1-&gt;ZUF</title>
+<path d="M940.74,-612.96C1036.67,-612.96 1132.6,-612.96 1228.53,-612.96" fill="none" stroke="#1f5fa8" stroke-width="1.8"/>
+<polygon fill="#1f5fa8" points="1228.38,-615.41 1235.38,-612.96 1228.38,-610.51 1228.38,-615.41" stroke="#1f5fa8" stroke-width="1.8"/>
+<text fill="#1f5fa8" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1052.57" y="-630.38">[I] Zählen in einem</text>
+<text fill="#1f5fa8" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1052.57" y="-617.63">Array → ab Stufe II</text>
+</g>
+
+<g class="node" id="node7">
+<title>SIEB</title>
+<path d="M924.65,-514.64C924.65,-514.64 812.12,-514.64 812.12,-514.64 806.12,-514.64 800.12,-508.64 800.12,-502.64 800.12,-502.64 800.12,-490.64 800.12,-490.64 800.12,-484.64 806.12,-478.64 812.12,-478.64 812.12,-478.64 924.65,-478.64 924.65,-478.64 930.65,-478.64 936.65,-484.64 936.65,-490.64 936.65,-490.64 936.65,-502.64 936.65,-502.64 936.65,-508.64 930.65,-514.64 924.65,-514.64" fill="#d6e6f7" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="808.76" y="-497.19">Sieb des Eratosthenes</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="828.64" y="-488.09">Markierliste · LZ 10</text>
+</g>
+
+<g class="edge" id="edge7">
+<title>A1-&gt;SIEB</title>
+<path d="M868.39,-594.6C868.39,-575.6 868.39,-544.97 868.39,-523.22" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="870.84,-523.31 868.39,-516.31 865.94,-523.31 870.84,-523.31" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="913.01" y="-559.06">[I] boolean-Array,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="913.01" y="-546.31">Index trägt Bedeutung</text>
+</g>
+
+<g class="node" id="node8">
+<title>SUCH</title>
+<path d="M1199.28,-514.64C1199.28,-514.64 1123.5,-514.64 1123.5,-514.64 1117.5,-514.64 1111.5,-508.64 1111.5,-502.64 1111.5,-502.64 1111.5,-490.64 1111.5,-490.64 1111.5,-484.64 1117.5,-478.64 1123.5,-478.64 1123.5,-478.64 1199.28,-478.64 1199.28,-478.64 1205.28,-478.64 1211.28,-484.64 1211.28,-490.64 1211.28,-490.64 1211.28,-502.64 1211.28,-502.64 1211.28,-508.64 1205.28,-514.64 1199.28,-514.64" fill="#fbd9c3" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="1140.77" y="-497.19">Suchen</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="1120.14" y="-488.09">linear / binär · LZ 11</text>
+</g>
+
+<g class="edge" id="edge8">
+<title>A1-&gt;SUCH</title>
+<path d="M925.84,-594.61C950.53,-586.79 979.59,-577.08 1005.39,-567.14 1043.91,-552.31 1086.66,-533.05 1117.66,-518.58" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="1118.6,-520.84 1123.9,-515.65 1116.52,-516.4 1118.6,-520.84" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1098.7" y="-559.06">[I] Durchlauf mit</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1098.7" y="-546.31">Abbruch</text>
+</g>
+
+<g class="node" id="node9">
+<title>CA1</title>
+<path d="M640.78,-514.64C640.78,-514.64 514,-514.64 514,-514.64 508,-514.64 502,-508.64 502,-502.64 502,-502.64 502,-490.64 502,-490.64 502,-484.64 508,-478.64 514,-478.64 514,-478.64 640.78,-478.64 640.78,-478.64 646.78,-478.64 652.78,-484.64 652.78,-490.64 652.78,-490.64 652.78,-502.64 652.78,-502.64 652.78,-508.64 646.78,-514.64 640.78,-514.64" fill="#cfeee6" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="537.26" y="-497.19">1D-Automaten</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="510.64" y="-488.09">Regel 30/31, Regelraum · LZ 6–7</text>
+</g>
+
+<g class="edge" id="edge9">
+<title>A1-&gt;CA1</title>
+<path d="M796.23,-611.27C718.85,-608.83 603.3,-599.64 575.39,-567.14 565.2,-555.27 565.84,-537.62 568.95,-523.07" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="571.3,-523.78 570.64,-516.4 566.55,-522.58 571.3,-523.78" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="629.39" y="-559.06">[II] Nachbarzugriff i±1,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="629.39" y="-546.31">Randbehandlung, Kopieren</text>
+</g>
+
+<g class="node" id="node10">
+<title>OOP</title>
+<path d="M1378.66,-514.64C1378.66,-514.64 1248.12,-514.64 1248.12,-514.64 1242.12,-514.64 1236.12,-508.64 1236.12,-502.64 1236.12,-502.64 1236.12,-490.64 1236.12,-490.64 1236.12,-484.64 1242.12,-478.64 1248.12,-478.64 1248.12,-478.64 1378.66,-478.64 1378.66,-478.64 1384.66,-478.64 1390.66,-484.64 1390.66,-490.64 1390.66,-490.64 1390.66,-502.64 1390.66,-502.64 1390.66,-508.64 1384.66,-514.64 1378.66,-514.64" fill="#d6e6f7" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="1260.14" y="-497.19">Objekte &amp; ArrayList</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="1244.77" y="-488.09">Klasse, dynamische Liste · ⊕ LZ 5</text>
+</g>
+
+<g class="edge" id="edge10">
+<title>A1-&gt;OOP</title>
+<path d="M940.65,-604.12C995.33,-597.18 1071.92,-585.3 1137.39,-567.14 1183.3,-554.4 1233.68,-533.79 1268.73,-518.32" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="1269.63,-520.6 1275.03,-515.51 1267.64,-516.12 1269.63,-520.6" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1243.77" y="-559.06">[II] feste Länge</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1243.77" y="-546.31">als Grenze erlebt</text>
+</g>
+
+<g class="node" id="node11">
+<title>A2</title>
+<path d="M465.03,-514.64C465.03,-514.64 345.75,-514.64 345.75,-514.64 339.75,-514.64 333.75,-508.64 333.75,-502.64 333.75,-502.64 333.75,-490.64 333.75,-490.64 333.75,-484.64 339.75,-478.64 345.75,-478.64 345.75,-478.64 465.03,-478.64 465.03,-478.64 471.03,-478.64 477.03,-484.64 477.03,-490.64 477.03,-490.64 477.03,-502.64 477.03,-502.64 477.03,-508.64 471.03,-514.64 465.03,-514.64" fill="#d6e6f7" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="379.14" y="-497.19">2D-Felder</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="342.39" y="-488.09">int[][], geschachtelte Schleifen</text>
+</g>
+
+<g class="edge" id="edge11">
+<title>A1-&gt;A2</title>
+<path d="M796.14,-608.73C700.51,-603.58 537.65,-591.49 483.39,-567.14 460.16,-556.72 438.96,-536.83 424.54,-520.99" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="426.65,-519.67 420.17,-516.06 422.98,-522.92 426.65,-519.67" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="522.39" y="-552.69">[II] Indexarithmetik</text>
+</g>
+
+<g class="node" id="node12">
+<title>CODE</title>
+<path d="M818.4,-399.14C818.4,-399.14 692.38,-399.14 692.38,-399.14 686.38,-399.14 680.38,-393.14 680.38,-387.14 680.38,-387.14 680.38,-375.14 680.38,-375.14 680.38,-369.14 686.38,-363.14 692.38,-363.14 692.38,-363.14 818.4,-363.14 818.4,-363.14 824.4,-363.14 830.4,-369.14 830.4,-375.14 830.4,-375.14 830.4,-387.14 830.4,-387.14 830.4,-393.14 824.4,-399.14 818.4,-399.14" fill="#cfeee6" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="726.89" y="-381.69">Codierung</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="689.01" y="-372.59">Bitmuster, Lauflänge · ⊕ LZ 7/10</text>
+</g>
+
+<g class="edge" id="edge13">
+<title>A1-&gt;CODE</title>
+<path d="M816.95,-594.63C781.21,-579.58 736.27,-553.94 714.64,-514.64 706.92,-500.62 708.55,-493.44 714.64,-478.64 721.07,-463.02 733.44,-466.55 741.39,-451.64 748.63,-438.06 752.14,-421.16 753.83,-407.43" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="756.23,-408.07 754.51,-400.85 751.35,-407.56 756.23,-408.07" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="751.01" y="-501.31">[II] Array ↔ String,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="751.01" y="-488.56">charAt()</text>
+</g>
+
+<g class="node" id="node13">
+<title>SORT</title>
+<path d="M1059.65,-399.14C1059.65,-399.14 947.12,-399.14 947.12,-399.14 941.12,-399.14 935.12,-393.14 935.12,-387.14 935.12,-387.14 935.12,-375.14 935.12,-375.14 935.12,-369.14 941.12,-363.14 947.12,-363.14 947.12,-363.14 1059.65,-363.14 1059.65,-363.14 1065.65,-363.14 1071.65,-369.14 1071.65,-375.14 1071.65,-375.14 1071.65,-387.14 1071.65,-387.14 1071.65,-393.14 1065.65,-399.14 1059.65,-399.14" fill="#fbd9c3" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="977.89" y="-381.69">Sortieren</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="943.76" y="-372.59">Selection/Bubble Sort · LZ 12</text>
+</g>
+
+<g class="edge" id="edge12">
+<title>A1-&gt;SORT</title>
+<path d="M926.51,-594.69C940.36,-588.08 953.86,-579.13 963.39,-567.14 1000.74,-520.14 1005.15,-446.01 1004.62,-407.41" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="1007.07,-407.74 1004.46,-400.8 1002.18,-407.85 1007.07,-407.74" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1049.04" y="-501.31">[II] Tauschen über</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1049.04" y="-488.56">Hilfsvariable, i+1-Grenzen</text>
+</g>
+
+<g class="node" id="node19">
+<title>BACK</title>
+<path d="M405.65,-168.14C405.65,-168.14 311.12,-168.14 311.12,-168.14 305.12,-168.14 299.12,-162.14 299.12,-156.14 299.12,-156.14 299.12,-144.14 299.12,-144.14 299.12,-138.14 305.12,-132.14 311.12,-132.14 311.12,-132.14 405.65,-132.14 405.65,-132.14 411.65,-132.14 417.65,-138.14 417.65,-144.14 417.65,-144.14 417.65,-156.14 417.65,-156.14 417.65,-162.14 411.65,-168.14 405.65,-168.14" fill="#e6dcf2" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="322.01" y="-150.69">Backtracking</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="307.76" y="-141.59">nur Projektoption · LZ 16</text>
+</g>
+
+<g class="edge" id="edge29">
+<title>REK-&gt;BACK</title>
+<path d="M60.39,-594.92C60.39,-572.58 60.39,-532.17 60.39,-497.64 60.39,-497.64 60.39,-497.64 60.39,-264.64 60.39,-215.7 202.52,-180.22 290.47,-162.96" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="290.91,-165.37 297.32,-161.63 289.98,-160.56 290.91,-165.37" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="107.27" y="-385.81">[II] Abbruchbedingung,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="107.27" y="-373.06">Aufrufstapel</text>
+</g>
+
+<g class="edge" id="edge18">
+<title>SUCH-&gt;SORT</title>
+<path d="M1111.14,-483.49C1090.16,-476.63 1066.51,-466.4 1048.39,-451.64 1033.68,-439.65 1022.18,-421.55 1014.48,-406.83" fill="none" stroke="#444444" stroke-dasharray="5,2"/>
+<polygon fill="#444444" points="1016.81,-406 1011.49,-400.84 1012.43,-408.2 1016.81,-406" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1085.89" y="-443.56">[II] binäre Suche</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1085.89" y="-430.81">braucht Sortierung</text>
+</g>
+
+<g class="edge" id="edge27">
+<title>SUCH-&gt;EFF</title>
+<path d="M1160.43,-478.46C1157.81,-437.66 1149,-332.06 1124.39,-247.64 1116.99,-222.26 1104.29,-194.87 1094.61,-175.77" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="1096.88,-174.83 1091.49,-169.73 1092.52,-177.07 1096.88,-174.83" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1185.63" y="-328.06">[II] Schritte zählen,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1185.63" y="-315.31">Aufwand vergleichen</text>
+</g>
+
+<g class="edge" id="edge15">
+<title>CA1-&gt;CODE</title>
+<path d="M603.71,-478.42C615.22,-470.58 628.74,-460.99 640.39,-451.64 653.45,-441.15 654.36,-435.67 668.14,-426.14 680.5,-417.59 694.76,-409.69 708.11,-403.01" fill="none" stroke="#444444" stroke-dasharray="5,2"/>
+<polygon fill="#444444" points="708.86,-405.37 714.06,-400.1 706.7,-400.97 708.86,-405.37" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="703.76" y="-443.56">[II] Regelnummer</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="703.76" y="-430.81">als Bitmuster</text>
+</g>
+
+<g class="node" id="node14">
+<title>GOL</title>
+<path d="M639.53,-399.14C639.53,-399.14 493.25,-399.14 493.25,-399.14 487.25,-399.14 481.25,-393.14 481.25,-387.14 481.25,-387.14 481.25,-375.14 481.25,-375.14 481.25,-369.14 487.25,-363.14 493.25,-363.14 493.25,-363.14 639.53,-363.14 639.53,-363.14 645.53,-363.14 651.53,-369.14 651.53,-375.14 651.53,-375.14 651.53,-387.14 651.53,-387.14 651.53,-393.14 645.53,-399.14 639.53,-399.14" fill="#cfeee6" stroke="#555555" stroke-width="0.8"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="531.51" y="-381.69">Game of Life</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="489.89" y="-372.59">Nachbarzählung, Doppelpuffer · LZ 8</text>
+</g>
+
+<g class="edge" id="edge16">
+<title>CA1-&gt;GOL</title>
+<path d="M553.82,-478.5C545.76,-471.23 537.69,-462.02 533.39,-451.64 529.05,-441.17 529.81,-436.89 533.39,-426.14 535.78,-418.96 539.86,-412 544.35,-405.82" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="546.02,-407.66 548.39,-400.64 542.16,-404.65 546.02,-407.66" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="585.89" y="-443.56">[II] synchrone Regel-</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="585.89" y="-430.81">anwendung, Doppelpuffer</text>
+</g>
+
+<g class="edge" id="edge14">
+<title>OOP-&gt;ZUF</title>
+<path d="M1310.87,-514.73C1309.8,-522.86 1308.67,-532.73 1308.14,-541.64 1307.29,-556.02 1307.48,-572.07 1307.95,-585.21" fill="none" stroke="#1f5fa8" stroke-width="1.8"/>
+<polygon fill="#1f5fa8" points="1305.48,-584.99 1308.22,-591.88 1310.38,-584.79 1305.48,-584.99" stroke="#1f5fa8" stroke-width="1.8"/>
+<text fill="#1f5fa8" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1358.77" y="-559.06">[I] ArrayList von Objekten</text>
+<text fill="#1f5fa8" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1358.77" y="-546.31">→ ab Stufe III</text>
+</g>
+
+<g class="edge" id="edge17">
+<title>A2-&gt;GOL</title>
+<path d="M417.69,-478.34C429.3,-463.02 447.89,-440.86 468.14,-426.14 480.58,-417.1 495.16,-409.32 509.24,-402.94" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="510.18,-405.2 515.6,-400.14 508.21,-400.71 510.18,-405.2" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="496.26" y="-443.56">[I] int[][] lesen</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="496.26" y="-430.81">und schreiben</text>
+</g>
+
+<g class="edge" id="edge23">
+<title>A2-&gt;WEG</title>
+<path d="M402.81,-478.27C400.28,-463.89 395.72,-443.13 388.39,-426.14 382.72,-413.01 375.59,-412.65 370.89,-399.14 358.5,-363.5 356.83,-319.4 357.25,-292.15" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="359.69,-292.49 357.41,-285.44 354.79,-292.37 359.69,-292.49" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="419.64" y="-385.81">[II] Nachbarn mit Rand-</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="419.64" y="-373.06">prüfung, parallele Felder</text>
+</g>
+
+<g class="edge" id="edge19">
+<title>SORT-&gt;VIS</title>
+<path d="M935.08,-373.13C841.18,-363.19 682.67,-345.2 673.39,-336.14 661.92,-324.94 659.32,-306.96 659.51,-292.09" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="661.94,-292.39 659.82,-285.28 657.05,-292.16 661.94,-292.39" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="716.89" y="-328.06">[I] Verfahren und</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="716.89" y="-315.31">Invariante verstanden</text>
+</g>
+
+<g class="edge" id="edge26">
+<title>SORT-&gt;EFF</title>
+<path d="M1009.25,-362.93C1022.92,-322.79 1056.96,-222.88 1072.9,-176.07" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="1075.14,-177.09 1075.08,-169.67 1070.5,-175.51 1075.14,-177.09" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1082.83" y="-270.31">[I] zwei lauffähige</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="1082.83" y="-257.56">Verfahren</text>
+</g>
+
+<g class="edge" id="edge21">
+<title>GOL-&gt;MODL</title>
+<path d="M651.89,-364.3C696.28,-355.49 745.52,-344.62 766.39,-336.14 796.23,-324.01 827.12,-304.21 848.88,-288.84" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="850.12,-290.97 854.38,-284.9 847.26,-286.98 850.12,-290.97" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="853.14" y="-328.06">[II] Übergangsregel</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="853.14" y="-315.31">selbst verändern</text>
+</g>
+
+<g class="edge" id="edge24">
+<title>GOL-&gt;WEG</title>
+<path d="M534.8,-362.9C497.89,-342.76 436.82,-309.44 397.1,-287.76" fill="none" stroke="#444444" stroke-dasharray="5,2"/>
+<polygon fill="#444444" points="398.58,-285.78 391.27,-284.58 396.24,-290.08 398.58,-285.78" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="512.52" y="-328.06">[I] Ausbreitung</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="512.52" y="-315.31">in Generationen</text>
+</g>
+
+<g class="edge" id="edge30">
+<title>WEG-&gt;BACK</title>
+<path d="M358.39,-247.4C358.39,-228.54 358.39,-198.13 358.39,-176.54" fill="none" stroke="#444444"/>
+<polygon fill="#444444" points="360.84,-176.68 358.39,-169.68 355.94,-176.68 360.84,-176.68" stroke="#444444"/>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="400.01" y="-212.56">[I] Labyrinth als Feld,</text>
+<text fill="#333333" font-family="Noto Sans" font-size="8.50" text-anchor="middle" x="400.01" y="-199.81">besucht markieren</text>
+</g>
+
+<g class="node" id="node20">
+<title>CT</title>
+<path d="M791.78,-77.14C791.78,-77.14 617,-77.14 617,-77.14 611,-77.14 605,-71.14 605,-65.14 605,-65.14 605,-51.5 605,-51.5 605,-45.5 611,-39.5 617,-39.5 617,-39.5 791.78,-39.5 791.78,-39.5 797.78,-39.5 803.78,-45.5 803.78,-51.5 803.78,-51.5 803.78,-65.14 803.78,-65.14 803.78,-71.14 797.78,-77.14 791.78,-77.14" fill="#f5f0c8" stroke="#555555" stroke-width="1.4"/>
+<text font-family="Noto Sans" font-size="11.00" font-weight="bold" text-anchor="start" x="668.39" y="-63.37">Castle Turing</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="646.64" y="-54.27">Abschlussprojekt · LZ 16–17</text>
+<text font-family="Noto Sans" font-size="9.00" text-anchor="start" x="613.64" y="-45.27">Zugang: Rang II in drei beliebigen Stationen</text>
+</g>
+
+
+</g>
+</svg>
