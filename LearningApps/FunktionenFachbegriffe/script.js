@@ -17,6 +17,9 @@ const cards = [
 ];
 const ids = "ABCDEFGHIJKL";
 const cookieName = "inf8-funktionen-fachbegriffe-v1";
+const securePage = location.protocol === "https:";
+const embedded = window.self !== window.top && securePage;
+const progressCookie = embedded ? cookieName + "-embed" : cookieName;
 const byId = id => document.getElementById(id);
 const grid = byId("grid");
 const download = byId("download");
@@ -31,13 +34,14 @@ function freshRound() {
   return { order, slots: Array(cards.length).fill(0), checked: false };
 }
 
-function readCookie() {
-  return document.cookie.split("; ").find(entry => entry.startsWith(cookieName + "="))?.slice(cookieName.length + 1);
+function readCookie(name) {
+  return document.cookie.split("; ").find(entry => entry.startsWith(name + "="))?.slice(name.length + 1);
 }
 
 function restore() {
   try {
-    const parts = /^([A-L]{12})-([0-6]{12})-([01])$/.exec(readCookie() || "");
+    const saved = readCookie(progressCookie) ?? (embedded ? readCookie(cookieName) : "");
+    const parts = /^([A-L]{12})-([0-6]{12})-([01])$/.exec(saved);
     if (parts && new Set(parts[1]).size === cards.length) {
       return { order: [...parts[1]], slots: [...parts[2]].map(Number), checked: parts[3] === "1" };
     }
@@ -54,9 +58,9 @@ function persist() {
   const path = new URL(".", location.href).pathname;
   let saved = false;
   try {
-    document.cookie = cookieName + "=" + value + "; Path=" + path + "; Max-Age=31536000; SameSite=Lax"
-      + (location.protocol === "https:" ? "; Secure" : "");
-    saved = readCookie() === value;
+    const attributes = embedded ? "; SameSite=None; Secure; Partitioned" : "; SameSite=Lax" + (securePage ? "; Secure" : "");
+    document.cookie = progressCookie + "=" + value + "; Path=" + path + "; Max-Age=31536000" + attributes;
+    saved = readCookie(progressCookie) === value;
   } catch {
     // Manche Browser blockieren bereits den Zugriff auf document.cookie.
   }
