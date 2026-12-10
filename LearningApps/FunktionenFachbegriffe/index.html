@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fachbegriffe zuordnen</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/html2canvas.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="container">
+    <div id="worksheet">
+      <header>
+        <p class="eyebrow">Klasse 8 · Modularisierung · Aufgabe 1</p>
+        <h1>Fachbegriffe zuordnen</h1>
+        <p>Ordne die Fachbegriffe und Beschreibungen den einzelnen Nummern zu.</p>
+      </header>
+      <div class="workspace">
+        <section class="reference panel" aria-labelledby="figure-title">
+          <h2 id="figure-title">Codegrafik</h2>
+          <img src="assets/aktivierung.png" width="420" height="322"
+               alt="int verdopple(int zahl) { return zahl * 2; } In setup() steht println(verdopple(5));. Markiert sind 1: int vor verdopple, 2: verdopple im Kopf, 3: int zahl, 4: return, 5: zahl * 2 und 6: verdopple(5).">
+          <h3>Fachbegriffe</h3>
+          <p>Parameter, Rückgabe, Rückgabetyp, Funktionsname, Rückgabewert und Funktionsaufruf</p>
+        </section>
+        <section class="exercise panel" aria-label="Zuordnung">
+          <div class="heading">
+            <h2>Zuordnung</h2>
+            <span id="counter"></span>
+          </div>
+          <p id="instruction"></p>
+          <div id="current" aria-live="polite"></div>
+          <div id="grid" aria-label="Nummern in der Codegrafik"></div>
+          <p id="result" role="status"></p>
+          <div class="actions" data-html2canvas-ignore>
+            <button type="button" class="primary" id="check">Zuordnung prüfen</button>
+            <button type="button" id="reset">Übung zurücksetzen</button>
+            <button type="button" id="copy" title="Aktuelle Zuordnung als Bild für Logseq kopieren">Kopieren</button>
+          </div>
+          <p id="help" class="notice" role="status" data-html2canvas-ignore></p>
+          <p id="copy-message" class="notice" role="status" data-html2canvas-ignore></p>
+          <a id="download" download="fachbegriffe-zuordnung.png" hidden data-html2canvas-ignore>Bild herunterladen</a>
+          <p id="storage-message" class="notice" role="status" data-html2canvas-ignore></p>
+          <noscript data-html2canvas-ignore>Aktiviere JavaScript, um die Karten zuzuordnen.</noscript>
+        </section>
+      </div>
+    </div>
+    <nav aria-label="Kursnavigation"><a href="../../Algorithmierung/uebersicht/index.html">← Zur Kursübersicht</a></nav>
+  </main>
+  <footer class="footer"><p>&copy; 2026 Martin-Andersen-Nexö-Gymnasium Dresden</p></footer>
+</body>
+</html>
